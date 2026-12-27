@@ -13,3 +13,5 @@ python3 main.py
 ```
 
 Python 3.13, standard library only. The program creates `/output` if needed and writes the one-line entry to `/output/entry.txt`.
+
+One sentence, set for New Year's Day, back Jan 2.
