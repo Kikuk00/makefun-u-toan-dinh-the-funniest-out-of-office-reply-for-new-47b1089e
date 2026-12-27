@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I'm away for New Year's Day, so this auto-reply is the "
-    "hardest-working version of me available today — the original "
-    "returns, reluctantly, on Jan 2."
+    "I'm away for New Year's Day and back Jan 2, so this auto-reply "
+    "is the hardest-working version of me today — it has already "
+    "replied faster than I managed all last year."
 )
 
 
